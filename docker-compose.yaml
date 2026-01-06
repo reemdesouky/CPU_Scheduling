@@ -1,0 +1,9 @@
+version: '3.8'
+
+services:
+  scheduler:
+    build: .
+    stdin_open: true  
+    tty: true         
+    volumes:
+      - ./testcases:ro
